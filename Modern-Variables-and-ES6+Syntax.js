@@ -207,5 +207,180 @@ console.log(name12,age12);
 
 
 
+// old way
+let r4 = 5;
+let y8 = 7;
+let temp = r4;
+r4 = y8;
+y8 = temp; 
+console.log(r4, y8);
+
+// modern way
+let rr = 6;
+let yy = 8;
+[rr, yy] = [yy, rr];
+console.log(rr, yy); 
+
+function getnumber(){
+    return[100, 200]
+};
+const [first55,second55] = getnumber();
+console.log(first55);
+console.log(second55);
+
+const userdata = [
+    "yashar",
+    19,
+    "Developer",
+    "salmas"
+]
+
+const [name88, age99, job67, city] = userdata;
+
+const masseger00 = 
+    `user information
+    name: ${name88}
+    age: ${age99}
+    job: ${job67}
+    city: ${city}`;
+
+console.log(masseger00)
+
+// Object Destructuring
+
+// old way
+const user77 = {
+    name: "yashar",
+    age: 19
+};
+
+console.log(user77.age);
+console.log(user77.name);
+
+
+// new way
+const user44 = {
+    name556: "mobin",
+    age9090: 19
+};
+
+const {name556, age9090} = user44;
+console.log(age9090);
+console.log(name556);
+
+
+
+
+// we use {} for object destructuring
+const user55 = {
+    name6667: "yashar",
+    age: 19,
+};
+const {name6667} = user55;
+console.log(name6667);
+
+// renameing variable
+const user666 = {
+    name: "sadra",
+    age: 21
+};
+
+const { name: username9090 } = user666;
+
+console.log(username9090);
+
+
+
+const user545 = {
+    name0000: "yashar",
+    age0000: 19,
+    job0000: "developer"
+};
+ 
+const { name0000,
+       age0000,
+       job0000,
+       city0000 = "salmas"
+     } = user545;
+
+console.log(city);
+
+const user123 = {
+    name: "yashar",
+    age: 19,
+    job: null
+};
+
+const { job = "salamas"} = user123;
+console.log(job);
+
+{
+    const user123456 = {
+        name: "pasha",
+        age: 25,
+        job: "Developer",
+        city: "Tabriz"
+    };
+
+    const { name8787, age, ...otherInfo } = user123456;
+
+    console.log(name8787);
+    console.log(age);
+    console.log(otherInfo);
+}
+
+function createUser({
+    name,
+    age = 18,
+    city = "Unknown"
+}) {
+    console.log(`Name: ${name}`);
+    console.log(`Age: ${age}`);
+    console.log(`City: ${city}`);
+}
+
+createUser({
+    name: "Sara"
+});
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
