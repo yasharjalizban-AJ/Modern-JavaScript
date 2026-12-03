@@ -344,6 +344,169 @@ createUser({
 });
 
 
+// (...)spread operator
+const numbers3344 = [10, 20, 30, 40, 50];
+console.log(...numbers3344);
+
+
+const fruits = ["apple", "Banana", "Orange"];
+const newfruits = [...fruits];
+console.log(newfruits);
+newfruits.push("Mango");
+console.log(fruits);
+console.log(newfruits);
+
+
+
+
+const frontend = ["HTML", "Css", "JavaScript"];
+const backend = ["Node.js", "Django", "C#"]
+const fullstack = [...frontend, ...backend];
+console.log(fullstack);
+
+
+const numbers3434 = [1, 2, 3];
+const result = [0, ...numbers3434, 4, 5, 6, 7];
+console.log(result);
+
+
+const user3322 = ["yashar", "sadra"];
+const newuser8787 = ["mobin", ...user3322, "pasha"];
+console.log(newuser8787);
+
+
+
+const score = [18, 19, 20, 17, 13];
+const highestScore = Math.max(...score);
+console.log(highestScore);
+
+const userFromAPI = {
+    id: 202,
+    name: "Yashar",
+    age: 19,
+    email: "yasharjalizban@gmail.com",
+    role: "soperuser"
+};
+
+const updateuser = {
+    ...userFromAPI,
+    age: 20
+};
+
+console.log(updateuser);
+
+// Default Parameters
+function Hello(name = "guest"){
+    console.log(`Hello ${name}`);
+}
+
+Hello("sadra");
+Hello();
+
+function create_User ( age = 18, ){
+    
+    console.log(`age: ${age}`);
+
+
+}
+
+create_User();
+
+
+function calcukateprice(price, tax = 10){
+    return price + (price * tax / 100);
+};
+console.log(calcukateprice(100));
+console.log(calcukateprice(100, 20));
+
+
+
+function generateId(id = Math.random()) {
+    console.log(id);
+}
+generateId();
+generateId(100);
+
+
+// Rest Parameters
+function sum(a, b, c) {
+    return a + b + c;
+};
+console.log(sum(10, 20, 30)); 
+
+function sum565(...numbers){
+    console.log(numbers);
+};
+
+sum565(10, 20, 30, 40, 50, 60);
+
+// calculate the sum of an unlimited number of numbers
+function sumAll(...numbers) {
+    return numbers.reduce((total, number446) => {
+        return total + number446;
+    }, 0);
+};
+
+console.log(sumAll(10, 20));
+console.log(sumAll(10, 20, 30, 40, 40));
+console.log(sumAll(10, 20, 30, 40, 50, 60, 70, 80, 90));
+
+const introduse  = (name, ...skills) => {
+    console.log(`Name: ${name}`);
+    console.log(`skillz: ${skills}`);
+
+};
+introduse("yashar", "HTML", "CSS", "JavaScript", "Node.js");
+
+
+function test (name, age, ...skills) {
+    console.log(`Name: ${name}`);
+    console.log(`Age: ${age}`);
+    console.log(`Skills: ${skills}`);
+}
+
+test("yashar", 19, "HTML", "CSS", "JavaScript", "Node.js");
+
+
+// Enhanced object literals
+
+// property shorthand
+const name34343434 = "sadra";
+const age34343434 = 21;
+const city7878 = "tabriz";
+
+const information = {
+    name34343434,
+    age34343434,
+    city7878
+};
+console.log(information)
+
+const productname = "laptop";
+const price667788 = 240000000;
+const brand = "Asus";
+
+const product990 = {
+    productname,
+    price667788,
+    brand
+};
+
+console.log(product990);
+
+
+const user4433 = {
+    name00009: "yashar";
+    
+}
+
+
+
+
+
+
+
+
 
 
 
