@@ -495,15 +495,133 @@ const product990 = {
 console.log(product990);
 
 
+
+
+const name00009 = "yashar";
+
+
 const user4433 = {
-    name00009: "yashar";
-    
-}
+    name: name00009  
+};
 
 
 
+// method shorthand
+const user9876 = {
+    name: "yasin",
+    greet00 (){
+        console.log("Hello");
+    }
+};
+
+user9876.greet00();
 
 
+
+const user4321 = {
+    name: "yashar",
+    age: 19,
+
+    introduse(){
+        console.log(`my name is ${this.name}`);
+        console.log(`i am ${this.age} years old`);
+    }
+
+};
+
+
+user4321.introduse();
+
+
+const product99 = {
+    name: "laptop",
+    price: 2000,
+    discount: 20,
+
+    calculatePrice(){
+        return this.price - (this.price * this.discount / 100);
+    }
+
+};
+
+
+console.log(product99.calculatePrice());
+
+const key = "name";
+const user443366 = {
+    [key]: "yashar"
+};
+
+console.log(user443366);
+
+
+// package =  it`s mean pack + age and show how old pack
+
+
+
+// optional chaining .?
+
+const user0987 = {
+    name: "yashar",
+    profile: {
+        contact: {
+            emaill: "yasharjalizban@gmail.com"
+        }
+    }
+};
+
+console.log(user0987.profile?.contact?.emaill);
+console.log(user0987.profile.contact.emaill);
+console.log(user0987.profile?.contact?.phone);
+
+const user345678 = {}
+console.log(user345678.profile?.contact?.phone);
+
+// optional chaining in arrays
+
+const students = [
+    {
+        name: "yashar",
+        scores: [18, 20, 19]
+    },
+    {
+        name: "mobin",
+    }
+];
+console.log(students[0].scores[1]);
+console.log(students[1].scores?.[0]);
+
+// Nullish Coalescing
+const username009988 = null;
+const result00 = username009988 ?? "yashar";
+console.log(result00);
+
+
+const username11 = "sadra";
+const result11 = username11 ?? "mobin";
+console.log(result11);
+
+const age04 = 0;
+
+console.log(age04 || 18);
+console.log(age04 ?? 18);
+
+
+
+const user05 = {
+    name: "pasha",
+    age: 0,
+    city: null
+};
+
+
+const name05 = user05.name ?? "Guest";
+const age05 = user05.age ?? 18;
+const city05 = user05.city ?? "Unknown";
+
+console.log(name05);
+console.log(age05);
+console.log(city05);
 
 
 
