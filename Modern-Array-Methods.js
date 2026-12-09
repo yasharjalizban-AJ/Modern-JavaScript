@@ -86,4 +86,3 @@ fruits.sort();
 
 console.log(fruits);
 
-
